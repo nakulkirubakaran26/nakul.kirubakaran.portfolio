@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Nakul Kirubakaran | AI Engineer, Co-Founder & Innovator</title>
+    <meta name="title" content="Nakul Kirubakaran | AI Engineer, Co-Founder & Innovator">
+    <meta name="description"
+        content="Portfolio of Nakul Kirubakaran  - B.Tech Artificial Intelligence & Data Science student, Co-Founder of Innolead Technologies, and Winner of Smart India Hackathon 2023.">
+    <meta name="keywords"
+        content="Nakul Kirubakaran, Innolead Technologies, AI Engineer, Smart India Hackathon 2023, Kingston Engineering College, Developer Portfolio, Machine Learning, IoT, Computer Vision">
+    <meta name="author" content="Nakul Kirubakaran">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://YOUR_SITE.netlify.app/">
+    <meta property="og:title" content="Nakul Kirubakaran | AI Engineer & Co-Founder">
+    <meta property="og:description"
+        content="Explore the portfolio of Nakul Kirubakaran  - Co-Founder of Innolead Technologies. B.Tech AI & Data Science student building intelligent systems.">
+    <meta property="og:image" content="assets/images/nakul-portrait-1.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://YOUR_SITE.netlify.app/">
+    <meta property="twitter:title" content="Nakul Kirubakaran | AI Engineer & Co-Founder">
+    <meta property="twitter:description"
+        content="Explore the portfolio of Nakul Kirubakaran - Co-Founder of Innolead Technologies. B.Tech AI & Data Science student building intelligent systems.">
+    <meta property="twitter:image" content="assets/images/nakul-portrait-1.jpg">
+
+    <!-- Fonts and Icon Libraries -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Structured Data (JSON-LD) for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Nakul Kirubakaran",
+      "alternateName": "nakul",
+      "url": "https://nakulsite.dev",
+      "jobTitle": "AI & Data Science Engineer",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Innolead Technologies"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Kingston Engineering College"
+      },
+      "sameAs": [
+        "https://github.com/nakulkirubakaran",
+        "https://www.linkedin.com/in/nakul-kirubakaran20070726",
+        "https://www.instagram.com/nakxl_reddy_26_?igsh=MWMyZmNuemZlajVjcQ=="
+      ]
+    }
+    </script>
+</head>
+
+<body style="overflow: hidden;">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <span class="bracket">|</span>
+            <span class="loader-text font-mono">NAKUL KIRUBAKARAN</span>
+            <span class="bracket">|</span>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <!-- Dynamic Canvas Background -->
+    <canvas id="neural-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#home" id="nav-logo-link"><span></span></a>
+            </div>
+
+            <button class="mobile-toggle" aria-label="Toggle navigation menu" id="hamburger-btn">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ol>
+                    <li><a href="#about" class="nav-item-link"><span>01.</span> About</a></li>
+                    <li><a href="#journey" class="nav-item-link"><span>02.</span> Experience</a></li>
+                    <li><a href="#projects" class="nav-item-link"><span>03.</span> Work</a></li>
+                    <li><a href="#certificates" class="nav-item-link"><span>04.</span> Achievements</a></li>
+                    <li><a href="#contact" class="nav-item-link"><span>05.</span> Contact</a></li>
+                </ol>
+                <div class="nav-resume">
+                    <a href="mailto:nakulbtechaids@gmail.com" class="btn btn-outline" id="nav-resume-btn">Email
+                        Me</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Left Sidebar (Socials) -->
+    <div class="sidebar sidebar-left">
+        <ul class="social-list">
+            <li><a href="https://github.com/nakulkirubakaran26" target="_blank" aria-label="GitHub"
+                    id="social-github"><i class="fa-brands fa-github"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/nakul-kirubakaran20070726" target="_blank" aria-label="LinkedIn"
+                    id="social-linkedin"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            <li><a href="mailto:nakulbtechaids@gmail.com" aria-label="Email" id="social-email"><i
+                        class="fa-regular fa-envelope"></i></a></li>
+            <li><a href="https://www.instagram.com/nakxl_reddy_26_?igsh=MWMyZmNuemZlajVjcQ==" target="_blank"
+                    aria-label="Instagram" id="social-instagram"><i class="fa-brands fa-instagram"></i></a></li>
+        </ul>
+        <div class="vertical-line"></div>
+    </div>
+
+    <!-- Right Sidebar (Email) -->
+    <div class="sidebar sidebar-right">
+        <div class="email-text">
+            <a href="mailto:nakulbtechaids@gmail.com" id="sidebar-email-link">nakulbtechaids@gmail.com</a>
+        </div>
+        <div class="vertical-line"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section id="home" class="creative-hero">
+            <div class="hero-top-row">
+                <div class="hero-top-left font-mono text-light">INNOVATOR</div>
+                <div class="hero-top-right font-mono">
+                    <div class="hero-date text-slate">PORTFOLIO / 2026</div>
+                </div>
+            </div>
+
+            <div class="hero-center-row">
+                <div class="hero-large-text text-light">NAKUL KIRUBAKARAN</div>
+                <div class="hero-portrait-container">
+                    <img src="assets/images/nakul-portrait-hero.png" alt="Nakul Kirubakaran Portrait"
+                        class="hero-portrait-img" id="hero-portrait">
+                </div>
+            </div>
+
+            <div class="hero-bottom-row">
+                <div class="hero-bottom-left text-slate">
+                    B.Tech Artificial Intelligence & Data Science student, programmer, innovator, and Co-Founder of
+                    Innolead Technologies. Building intelligent voice assistants, computer vision telemetry, and
+                    real-world AI systems.
+                </div>
+                <div class="hero-bottom-right text-slate">
+                    Winner of Projectexpo 2026. Specializing in connecting machine learning algorithms with
+                    microcontrollers and IoT sensors to create smart human-machine interfaces.
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll to About Me" id="hero-scroll-btn">
+                    <span class="mouse-icon">
+                        <span class="scroll-wheel"></span>
+                    </span>
+                    <span class="scroll-text font-mono text-slate">SCROLL</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section scroll-section">
+            <h2 class="section-heading text-light animate-on-scroll"><span>01.</span> About Me</h2>
+            <div class="section-grid">
+                <div class="about-text animate-on-scroll">
+                    <p class="text-slate">
+                        Hello! I'm NAKUL KIRUBAKARAN, an innovation-driven AI &
+                        Data Science engineer student at Kingston Engineering College. I am highly curious about how
+                        software algorithms interact
+                        with physical systems. My passion lies in constructing intelligent assistants and automation
+                        solutions, inspired by systems like Jarvis and Friday.
+                    </p>
+                    <p class="text-slate">
+                        I combine software frameworks with hardware capabilities, working extensively with single-board
+                        computers, microcontrollers, and advanced sensing technologies to develop tools that solve
+                        real-world problems.
+                    </p>
+                    <p class="text-slate">
+                        Here are some of the technologies and platforms I've been working with recently:
+                    </p>
+                    <ul class="skills-list font-mono text-slate">
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                        <li>C / C++</li>
+                        <li>Arduino</li>
+                        <li>Raspberry Pi</li>
+                        <li>OpenCV & MediaPipe</li>
+                        <li>Machine Learning</li>
+                        <li>Firebase</li>
+                        <li>IoT systems</li>
+                    </ul>
+                </div>
+                <div class="about-image-container animate-on-scroll">
+                    <div class="image-wrapper">
+                        <div class="image-overlay"></div>
+                        <img src="assets/images/nakul-portrait-1.jpg" loading="lazy" alt="Nakul Kirubakaran"
+                            class="about-img" id="about-profile-pic">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skill Cards Sub-Section -->
+            <div class="skills-grid-container animate-on-scroll">
+                <h3 class="skills-section-title text-light">Technical Skills Matrix</h3>
+                <div class="skills-category-grid">
+
+                    <div class="skill-category-card">
+                        <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h4 class="text-light">Programming</h4>
+                        <ul class="card-skills-list font-mono text-slate">
+                            <li>Python</li>
+                            <li>JavaScript</li>
+                            <li>C / C++</li>
+                            <li>Arduino IDE</li>
+                            <li>HTML5 & CSS3</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category-card">
+                        <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h4 class="text-light">AI & Software</h4>
+                        <ul class="card-skills-list font-mono text-slate">
+                            <li>Machine Learning</li>
+                            <li>Computer Vision</li>
+                            <li>MediaPipe / OpenCV</li>
+                            <li>AI Assistants</li>
+                            <li>AI Automation</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category-card">
+                        <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h4 class="text-light">Hardware & IoT</h4>
+                        <ul class="card-skills-list font-mono text-slate">
+                            <li>Raspberry Pi</li>
+                            <li>Arduino Uno/Nano</li>
+                            <li>EMG Muscle Sensors</li>
+                            <li>IoT Network Systems</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category-card">
+                        <div class="card-icon"><i class="fa-solid fa-wrench"></i></div>
+                        <h4 class="text-light">Tools & Platforms</h4>
+                        <ul class="card-skills-list font-mono text-slate">
+                            <li>Firebase DB</li>
+                            <li>Git & GitHub</li>
+                            <li>Google Colab</li>
+                            <li>VS Code</li>
+                            <li>Terminal / Unix</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience / Journey Section -->
+        <section id="journey" class="journey-section scroll-section">
+            <h2 class="section-heading text-light animate-on-scroll"><span>02.</span> Where I've Worked</h2>
+
+            <div class="tabs-container">
+                <!-- Tab Headers -->
+                <div role="tablist" class="tab-list" aria-label="Professional Journey" id="journey-tabs">
+                    <button role="tab" aria-selected="true" aria-controls="panel-innolead" id="tab-innolead"
+                        class="tab-btn active">
+                        Innolead Technologies
+                    </button>
+                    <button role="tab" aria-selected="false" aria-controls="panel-sih" id="tab-sih" class="tab-btn">
+                        Scitech Expo 2026
+                    </button>
+                    <button role="tab" aria-selected="false" aria-controls="panel-public-speaking"
+                        id="tab-public-speaking" class="tab-btn">
+                        Public Speaker & Presenter
+                    </button>
+                </div>
+
+                <!-- Tab Panels -->
+                <div class="tab-content-container animate-on-scroll">
+
+                    <!-- Panel 1: Innolead -->
+                    <div role="tabpanel" id="panel-innolead" aria-labelledby="tab-innolead" class="tab-panel active">
+                        <h3 class="role-title text-light">Co-Founder & Lead Engineer <span class="company-name">@
+                                Innolead Technologies</span></h3>
+                        <p class="role-duration font-mono text-slate">January 2026 - Present</p>
+                        <ul class="role-bullets text-slate">
+                            <li>Co-founded and engineered systems for an innovative student-led tech startup focusing on
+                                intelligent automation.</li>
+                            <li>Collaborated with multi-disciplinary teams to conceptualize, build, and deploy software
+                                and hardware integrated prototypes.</li>
+                            <li>Steered development of real-time intelligence systems utilizing machine learning
+                                algorithms and IoT sensors.</li>
+                            <li>Managed project development lifecycles, team assignments, and coordinated presentations
+                                for startup incubation pitches.</li>
+                        </ul>
+                        <div class="journey-image-wrapper">
+                            <img src="assets/images/innolead-logo.jpg.jpeg" loading="lazy" alt="Innolead Logo"
+                                class="journey-img" id="journey-img-innolead">
+                        </div>
+                        <div style="margin-top: 30px;">
+                            <a href="https://innolead-technologies.web.app" target="_blank"
+                                class="btn btn-outline">Visit Innolead Technologies</a>
+                        </div>
+                    </div>
+
+                    <!-- Panel 2:  Scitech Expo 2026 -->
+                    <div role="tabpanel" id="panel-sih" aria-labelledby="tab-sih" class="tab-panel">
+                        <h3 class="role-title text-light">Team Leader & Winner <span class="company-name">@ Scitech
+                                Expo 2026</span></h3>
+                        <p class="role-duration font-mono text-slate">April 2026</p>
+                        <ul class="role-bullets text-slate">
+                            <li>Led the innovation team <strong>"MMTD"</strong> to secure the 1st position
+                                (Winner).</li>
+                            <li>Developed a fully working software integrated with IoT devices and AI algorithms.</li>
+                            <li>Engineered key functionalities and coordinated the integration of database layers, user
+                                interfaces, and custom intelligence features to solve real world problem
+                                statements.</li>
+                        </ul>
+                        <div class="journey-image-wrapper">
+                            <img src="assets/images/nakul-portrait-2.jpg" loading="lazy" alt="Nakul at Scitech Expo"
+                                class="journey-img" id="journey-img-scitech">
+                        </div>
+                    </div>
+
+                    <!-- Panel 3:  Public Speaker & Presenter-->
+                    <div role="tabpanel" id="panel-public-speaking" aria-labelledby="tab-public-speaking"
+                        class="tab-panel">
+                        <h3 class="role-title text-light">
+                            Public Speaker & Presenter
+                            <span class="company-name">@ College Events & Technical Seminars</span>
+                        </h3>
+
+                        <p class="role-duration font-mono text-slate">
+                            2025,2026 – Present
+                        </p>
+
+                        <ul class="role-bullets text-slate">
+                            <li>Delivered presentations on Artificial Intelligence, emerging technologies, and project
+                                innovations during academic and technical events.</li>
+
+                            <li>Developed strong communication and stage presence through speeches, seminars, and group
+                                discussions.</li>
+
+                            <li>Successfully presented project demonstrations and technical concepts to faculty members,
+                                judges, and student audiences.</li>
+
+                            <li>Represented teams during hackathons, project reviews, and competitions by explaining
+                                ideas, methodologies, and outcomes effectively.</li>
+
+                            <li>Continuously improving public speaking, leadership, and professional communication
+                                skills through active participation in college events.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-section">
+            <h2 class="section-heading text-light animate-on-scroll"><span>03.</span> Some Things I've Built</h2>
+
+            <div class="projects-grid">
+
+                <!-- Project 1: Aura -->
+                <div class="project-card animate-on-scroll">
+                    <div class="project-image-container">
+                        <div class="project-img-overlay"></div>
+                        <img src="assets/images/aura-project.png" loading="lazy" alt="Aura AI Assistant Preview"
+                            class="project-img" id="project-img-aura">
+                    </div>
+                    <div class="project-content">
+                        <p class="project-overline font-mono">Featured Project</p>
+                        <h3 class="project-title text-light">Aura – Personal AI Assistant</h3>
+                        <div class="project-description">
+                            <p class="text-slate">
+                                A voice-controlled AI assistant inspired by Jarvis/Friday. Features interactive speech
+                                recognition, responsive text-to-speech output, and capabilities to open applications and
+                                websites. Built using Python, AI modules, and custom NLP routines to bridge human intent
+                                with computer tasks.
+                            </p>
+                        </div>
+                        <ul class="project-tech-list font-mono text-slate">
+                            <li>Python</li>
+                            <li>Speech Recognition</li>
+                            <li>Google Gemini API</li>
+                            <li>Pyttsx3</li>
+                            <li>Automation</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" target="_blank" aria-label="GitHub Repository"><i
+                                    class="fa-brands fa-github"></i></a>
+                            <a href="#" target="_blank" aria-label="Live Demo"><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Sports Vision -->
+            <div class="project-card project-card-reversed animate-on-scroll">
+                <div class="project-image-container">
+                    <div class="project-img-overlay"></div>
+                    <img src="assets/images/sports-vision.png" loading="lazy" alt="Sports Vision tracking telemetry"
+                        class="project-img" id="project-img-sports-vision">
+                </div>
+                <div class="project-content">
+                    <p class="project-overline font-mono">Featured Project</p>
+                    <h3 class="project-title text-light">Sports Vision Tracking System</h3>
+                    <div class="project-description">
+                        <p class="text-slate">
+                            Sports Vision is an intelligent athlete monitoring system designed to track body movements,
+                            muscle activity, and fatigue levels in real time. It combines computer vision (MediaPipe
+                            Pose), wearable EMG sensors, and machine learning to provide coaches and athletes with
+                            detailed performance insights and injury prevention alerts at a low cost.
+                        </p>
+                    </div>
+                    <ul class="project-tech-list font-mono text-slate">
+                        <li>Raspberry Pi</li>
+                        <li>Arduino</li>
+                        <li>EMG Sensors</li>
+                        <li>MediaPipe Pose</li>
+                        <li>Python</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="#" target="_blank" aria-label="GitHub Repository"><i
+                                class="fa-brands fa-github"></i></a>
+                        <a href="#" target="_blank" aria-label="Live Demo"><i
+                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+
+            <!-- Other Projects Sub-Section -->
+            <div class="other-projects-container">
+                <h3 class="other-projects-title text-light">Other Noteworthy Projects</h3>
+                <div class="other-projects-grid">
+                    <div class="other-project-card animate-on-scroll">
+                        <div class="card-header">
+                            <div class="folder-icon"><i class="fa-regular fa-folder-open"></i></div>
+                        </div>
+                        <h4 class="other-project-name text-light">Ivaan Intelligent Project</h4>
+                        <p class="other-project-desc text-slate">
+                            A futuristic, next-generation intelligent command system currently under active development.
+                            Aims to merge advanced computer vision layers with local LLMs to create ambient device
+                            intelligence.
+                        </p>
+                        <ul class="other-project-tech font-mono text-slate">
+                            <li>Python</li>
+                            <li>Local LLMs</li>
+                            <li>OpenCV</li>
+                            <li>IoT</li>
+                        </ul>
+                    </div>
+
+                    <div class="other-project-card animate-on-scroll">
+                        <div class="card-header">
+                            <div class="folder-icon"><i class="fa-regular fa-folder-open"></i></div>
+                        </div>
+                        <h4 class="other-project-name text-light">IoT Smart Ambient Assistant</h4>
+                        <p class="other-project-desc text-slate">
+                            A home automation controller using ESP8266 and bluetooth HC-05 sensors to command domestic
+                            appliances. Integrates custom voice parser feeds to toggle hardware triggers.
+                        </p>
+                        <ul class="other-project-tech font-mono text-slate">
+                            <li>C++</li>
+                            <li>ESP8266</li>
+                            <li>Bluetooth</li>
+                            <li>JSON</li>
+                        </ul>
+                    </div>
+                    <div class="other-project-card animate-on-scroll">
+                        <div class="card-header">
+                            <div class="folder-icon"><i class="fa-regular fa-folder-open"></i></div>
+                        </div>
+                        <h4 class="other-project-name text-light">Real-Time Muscle Signal Classifier</h4>
+                        <p class="other-project-desc text-slate">
+                            An EMG signal pattern classifier trained on Scikit-Learn to categorize muscle contractions
+                            and map them to custom cursor controls in real-time.
+                        </p>
+                        <ul class="other-project-tech font-mono text-slate">
+                            <li>Python</li>
+                            <li>Scikit-Learn</li>
+                            <li>NumPy</li>
+                            <li>Bio Signal Processing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates & Awards Section -->
+        <section id="certificates" class="certificates-section scroll-section">
+            <h2 class="section-heading text-light animate-on-scroll"><span>04.</span> Achievements & Gallery</h2>
+            <p class="section-intro text-slate">
+                Click on any of the certificates below to expand and view them in full detail.
+            </p>
+
+            <div class="certificates-grid">
+
+                <!-- Cert 1: VIBEAITHON 2025 CERTIFICATE -->
+                <div class="cert-card animate-on-scroll" tabindex="0" data-img-src="assets/images/vibe.jpg"
+                    data-title="VIBEAITHON 2025 CERTIFICATE" id="cert-card-sih">
+                    <div class="cert-img-container">
+                        <img src="assets/images/vibe.jpg" loading="lazy"
+                            alt="Participant in the VIBEAITHON 2025 Certificate Thumbnail" class="cert-img">
+                        <div class="cert-hover-overlay">
+                            <div class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="text-light">VIBEAITHON 2025</h3>
+                        <p class="text-slate">Participant Certificate in the VIBEAITHON 2025.</p>
+                    </div>
+                </div>
+
+                <!-- Cert 2:  Scitech Expo 2026 -->
+                <div class="cert-card animate-on-scroll" tabindex="0" data-img-src="assets/images/nakul-portrait-2.jpg"
+                    data-title="Scitech Expo 2026 - Winner Certificate" id="cert-card-scitech">
+                    <div class="cert-img-container">
+                        <img src="assets/images/nakul-portrait-2.jpg" loading="lazy"
+                            alt="Scitech Expo 2026 Certificate Thumbnail" class="cert-img">
+                        <div class="cert-hover-overlay">
+                            <div class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="text-light"> Scitech Expo 2026 </h3>
+                        <p class="text-slate">Scitech Expo 2026.</p>
+                    </div>
+                </div>
+
+                <!-- Cert 2: GGITS -->
+                <div class="cert-card animate-on-scroll" tabindex="0" data-img-src="assets/images/nexus26.jpeg"
+                    data-title="NEXUS'26 24 hours Hackathon - Participant Certificate" id="cert-card-ggits">
+                    <div class="cert-img-container">
+                        <img src="assets/images/nexus26.jpeg" loading="lazy"
+                            alt="NEXUS'26 24 hours Hackathon - Participant Certificate Thumbnail" class="cert-img">
+                        <div class="cert-hover-overlay">
+                            <div class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="text-light">NEXUS'26 24 hours Hackathon participants</h3>
+                        <p class="text-slate">participation is more important than winning</p>
+                    </div>
+                </div>
+
+                <!-- Cert 3: National Mathematics Day - 1st Place -->
+                <div class="cert-card animate-on-scroll" tabindex="0" data-img-src="assets/images/maths-day-1st.jpg"
+                    data-title="National Mathematics Day - 1st Place" id="cert-card-maths-1">
+                    <div class="cert-img-container">
+                        <img src="assets/images/maths-day-1st.jpg" loading="lazy"
+                            alt="National Mathematics Day 1st Place Certificate Thumbnail" class="cert-img">
+                        <div class="cert-hover-overlay">
+                            <div class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="text-light">National Mathematics Day</h3>
+                        <p class="text-slate">1st Place for Paper Presentation</p>
+                    </div>
+                </div>
+
+                <!-- Cert 4: National Mathematics Day - 2nd Place -->
+                <div class="cert-card animate-on-scroll" tabindex="0" data-img-src="assets/images/maths-day-2nd.jpg"
+                    data-title="National Mathematics Day - 2nd Place" id="cert-card-maths-2">
+                    <div class="cert-img-container">
+                        <img src="assets/images/maths-day-2nd.jpg" loading="lazy"
+                            alt="National Mathematics Day 2nd Place Certificate Thumbnail" class="cert-img">
+                        <div class="cert-hover-overlay">
+                            <div class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="text-light">National Mathematics Day</h3>
+                        <p class="text-slate">2nd Place for Paper Presentation</p>
+                    </div>
+                </div>
+
+                <!-- Cert 5: StartBiz 2025 - 3rd Place -->
+                <div class="cert-card animate-on-scroll" tabindex="0" data-img-src="assets/images/startbiz-3rd.jpg"
+                    data-title="StartBiz 2025 - 3rd Place" id="cert-card-startbiz">
+                    <div class="cert-img-container">
+                        <img src="assets/images/startbiz-3rd.jpg" loading="lazy"
+                            alt="StartBiz 2025 3rd Place Certificate Thumbnail" class="cert-img">
+                        <div class="cert-hover-overlay">
+                            <div class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="text-light">StartBiz 2025</h3>
+                        <p class="text-slate">3rd Place at National Entrepreneurship Day. A huge shoutout to my amazing teammate, Prathisha P, for her brilliant contributions and making this win possible!</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-section">
+            <h2 class="section-heading text-light animate-on-scroll"><span>05.</span> What's Next?</h2>
+            <div class="contact-cta-container animate-on-scroll">
+                <h3 class="contact-title text-light">Get In Touch</h3>
+                <p class="contact-desc text-slate">
+                    My inbox is always open! Whether you have a project idea, want to collaborate on AI and IoT
+                    integrations, have a query about Innolead Technologies, or just want to say hi, feel free to reach
+                    out. I will get back to you as soon as possible!
+                </p>
+                <div class="contact-trigger-wrapper">
+                    <button class="btn btn-outline" id="contact-toggle-btn">Let's Connect</button>
+                </div>
+            </div>
+
+            <!-- Expandable Contact Form Container -->
+            <div class="contact-form-container animate-on-scroll" id="contact-form-container">
+                <form class="contact-form" id="portfolio-contact-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="form-name" class="font-mono text-slate">Name</label>
+                            <input type="text" id="form-name" name="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email" class="font-mono text-slate">Email or Phone No.</label>
+                            <input type="email" id="form-email" name="email" required
+                                placeholder="your.email@domain.com or +91 0000000000">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-subject" class="font-mono text-slate">Subject</label>
+                        <input type="text" id="form-subject" name="subject" required
+                            placeholder="Project Proposal, Incubation, Networking...">
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message" class="font-mono text-slate">Message</label>
+                        <textarea id="form-message" name="message" required rows="6"
+                            placeholder="Hi Nakul, I'd like to discuss..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-outline" id="form-submit-btn">Connect</button>
+
+                    <!-- Fixed inline feedback message element -->
+                    <div class="form-feedback" id="form-feedback"></div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-socials">
+            <ul class="footer-social-list">
+                <li><a href="https://github.com/nakulkirubakaran" target="_blank" aria-label="GitHub"><i
+                            class="fa-brands fa-github"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/nakul-kirubakaran20070726" target="_blank"
+                        aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                <li><a href="mailto:nakulbtechaids@gmail.com" aria-label="Email"><i
+                            class="fa-regular fa-envelope"></i></a></li>
+                <li><a href="https://www.instagram.com/nakxl_reddy_26_?igsh=MWMyZmNuemZlajVjcQ==" target="_blank"
+                        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            </ul>
+        </div>
+        <div class="footer-text font-mono text-slate">
+            <a href="https://innolead-technologies.web.app" target="_blank" id="footer-repo-link">
+                Designed & Built by Nakul Kirubakaran @ Innolead Technologies<br>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal for Certificates -->
+    <div class="lightbox-modal" id="cert-lightbox" aria-hidden="true" role="dialog">
+        <button class="lightbox-close" aria-label="Close certificate view" id="lightbox-close-btn">&times;</button>
+        <div class="lightbox-content">
+            <img src="" alt="Full size certificate" class="lightbox-img" id="lightbox-img">
+            <h3 class="lightbox-title text-light" id="lightbox-title"></h3>
+        </div>
+    </div>
+
+    <!-- 3D Tilt Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
